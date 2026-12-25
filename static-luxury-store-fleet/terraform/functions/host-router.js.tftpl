@@ -1,0 +1,11 @@
+var hostMap = ${host_map};
+function handler(event) {
+  var request = event.request;
+  var host = request.headers.host ? request.headers.host.value.toLowerCase() : "";
+  var store = hostMap[host];
+  if (!store) { return {statusCode: 404, statusDescription: "Unknown storefront"}; }
+  var uri = request.uri;
+  if (uri.endsWith("/")) uri += "index.html";
+  request.uri = "/sites/" + store + uri;
+  return request;
+}

@@ -1,0 +1,30 @@
+{
+  "version": "2026-07-22",
+  "currency": "USD",
+  "products": [
+    {
+      "sku": "LUX-BAG-001",
+      "name": "Aurelia Structured Handbag",
+      "description": "Full-grain leather structured handbag.",
+      "price_cents": 129500,
+      "image": "https://placehold.co/900x900?text=Aurelia+Bag",
+      "inventory": 12
+    },
+    {
+      "sku": "LUX-WAT-002",
+      "name": "Nocturne Automatic Watch",
+      "description": "Automatic movement with sapphire crystal.",
+      "price_cents": 245000,
+      "image": "https://placehold.co/900x900?text=Nocturne+Watch",
+      "inventory": 8
+    },
+    {
+      "sku": "LUX-SCF-003",
+      "name": "Maison Silk Scarf",
+      "description": "Printed silk twill scarf.",
+      "price_cents": 39500,
+      "image": "https://placehold.co/900x900?text=Maison+Scarf",
+      "inventory": 30
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+output "site_bucket_name" { value=aws_s3_bucket.sites.id }
+output "catalog_bucket_name" { value=module.catalog.primary_bucket_name }
+output "catalog_replica_buckets" { value=module.catalog.replica_bucket_names }
+output "cloudfront_domain" { value=aws_cloudfront_distribution.sites.domain_name }
+output "api_endpoint" { value=aws_apigatewayv2_api.api.api_endpoint }
+output "orders_table" { value=aws_dynamodb_table.orders.name }
+output "order_archive_bucket" { value=aws_s3_bucket.archive.id }
+output "staff_user_pool_id" { value=aws_cognito_user_pool.staff.id }
+output "staff_client_id" { value=aws_cognito_user_pool_client.staff.id }
